@@ -25,6 +25,14 @@ What can you learn about a web app when all you have is its URL? For **YATA**, o
 
 ## Projects
 
+### [WhoElse](https://github.com/nishantx4/WhoElse)
+
+A desktop Chrome extension that compares what happens after **Accept all** and **Reject all**. It shows which hosts responded and which browser storage keys changed. The receipts stay in the browser. [See the demo and screenshots ↗](https://github.com/nishantx4/WhoElse#readme)
+
+### [Theta](https://github.com/nishantx4/Theta)
+
+A lightweight Android browser I co-built with a friend, using Kotlin, Jetpack Compose, and WebView. We designed it for budget Android phones and unreliable connections. [Explore the source ↗](https://github.com/nishantx4/Theta)
+
 <a href="https://stellarlink.site/"><img src="./ghost-cover.png" width="100%" alt="GhostRecon · Python terminal dashboard for web and API assessment reports"></a>
 
 I wanted a reviewer to see **why** a finding was flagged. GhostRecon puts the evidence, severity, and confidence together in a terminal dashboard. It exports Markdown for people and JSON for tools. Optional Ed25519 signatures let a reviewer check whether a report has changed. [Project notes ↗](https://stellarlink.site/)
