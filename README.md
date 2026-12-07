@@ -25,11 +25,11 @@ What can you learn about a web app when all you have is its URL? For **YATA**, o
 
 ## Projects
 
-### [WhoElse](https://github.com/nishantx4/WhoElse)
+<a href="https://github.com/nishantx4/WhoElse"><img src="./whoelse-cover.png" width="100%" alt="WhoElse · Chrome extension · Two choices, two privacy receipts"></a>
 
 A desktop Chrome extension that compares what happens after **Accept all** and **Reject all**. It shows which hosts responded and which browser storage keys changed. The receipts stay in the browser. [See the demo and screenshots ↗](https://github.com/nishantx4/WhoElse#readme)
 
-### [Theta](https://github.com/nishantx4/Theta)
+<a href="https://github.com/nishantx4/Theta"><img src="./theta-cover.png" width="100%" alt="Theta · A lightweight Android browser co-built with a friend"></a>
 
 A lightweight Android browser I co-built with a friend, using Kotlin, Jetpack Compose, and WebView. We designed it for budget Android phones and unreliable connections. [Explore the source ↗](https://github.com/nishantx4/Theta)
 
@@ -54,8 +54,8 @@ During my cybersecurity internship at **Future Interns**, I wrote three assessme
 
 ## GitHub & research
 
-<img src="./field-index.png" width="100%" alt="Eight public non-fork project repositories, three internship reports, and one co-authored paper as of December 2026.">
+<img src="./field-index-09.png" width="100%" alt="Nine public non-fork project repositories, three internship reports, and one co-authored paper as of December 2026.">
 
-December 2026 · Project count excludes forks and this profile repository. [Browse repositories ↗](https://github.com/nishantx4?tab=repositories)
+December 2026 · 9 public project repositories, excluding forks and this profile repository. [Browse repositories ↗](https://github.com/nishantx4?tab=repositories)
 
 **Open to paid internships** in application security or software development for **2–3 months**, preferably remote. [Get in touch on LinkedIn ↗](https://www.linkedin.com/in/nishant-kale-112007369/)
