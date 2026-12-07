@@ -1,26 +1,53 @@
-<a href="https://stellarlink.site/"><img src="./stellarlink.svg" alt="Nishant Kale · Stellarlink" width="100%"></a>
+<a href="https://stellarlink.site/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./stellar-orbit.png"><img src="./stellar-orbit.gif" width="100%" alt="Nishant Kale · Stellarlink · Application security · Nagpur, India"></picture></a>
 
-I'm **Nishant**, a final-year Computer Technology student in Nagpur. I build tools to see what apps miss. Most of my work starts with a running web app, an API, or a browser tab.
+<p align="center">
+  <a href="https://stellarlink.site/"><img src="./portfolio.png" height="34" alt="Portfolio"></a>
+  <a href="https://doi.org/10.58257/IJPREMS55167"><img src="./research.png" height="34" alt="Read the YATA paper"></a>
+  <a href="https://www.linkedin.com/in/nishant-kale-112007369/"><img src="./linkedin.png" height="34" alt="LinkedIn"></a>
+</p>
 
-[Portfolio](https://stellarlink.site/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/nishant-kale-112007369/) &nbsp;·&nbsp; [Research paper](https://doi.org/10.58257/IJPREMS55167)
+I'm **Nishant**, a final-year Computer Technology student in Nagpur. I build tools to see what apps miss. Usually that means testing a running app over HTTP. Sometimes it means spending an afternoon watching what a single browser tab does.
 
-## YATA · Testing from the outside
+[Research](#research) · [Projects](#projects) · [Toolkit](#toolkit) · [Field notes](#field-notes)
 
-What can you learn about a web app when all you have is its URL? For **Yet Another Threat Antagonist**, our final-year team project, I built **RECON** to investigate that question. It tests running applications over HTTP without access to their source code. I also contributed to the development-side module and co-authored our research paper.
+## Research
 
-**RECON reported 27 findings** on one deliberately vulnerable test app. In a separate evaluation, our team's repair engine fixed 20 deliberately introduced vulnerabilities across 19 repositories.
+<a href="https://doi.org/10.58257/IJPREMS55167"><img src="./yata-cover.png" width="100%" alt="YATA · Yet Another Threat Antagonist"></a>
 
-[Read our evaluation ↗](https://doi.org/10.58257/IJPREMS55167)
+What can you learn about a web app when all you have is its URL? For **YATA**, our final-year team project, I built **RECON**, the module that tests running applications over HTTP without source-code access. I also contributed to the development-side module and co-authored our paper.
 
-## On my workbench
+| What we evaluated | What we observed |
+| --- | --- |
+| **RECON**, my deployment-side scanner | Reported **27 findings** on one deliberately vulnerable app. |
+| **The team's repair engine** | Fixed **20 introduced vulnerabilities** across **19 test repositories**. |
 
-**GhostRecon** · Python  
-I built a terminal dashboard for web and API assessments. Each finding shows its severity, confidence, and supporting evidence. The tool exports Markdown and JSON reports with optional Ed25519 signatures so a reviewer can check whether a report has changed. [Project notes ↗](https://stellarlink.site/)
+[Read our published evaluation ↗](https://doi.org/10.58257/IJPREMS55167)
 
-**Chronos** · JavaScript / Chrome Manifest V3  
-I built a Chrome extension that watches YouTube's player for ad breaks and skips or speeds through them. Its popup keeps count and shows an estimate of the time saved. [View Chronos ↗](https://github.com/nishantx4/Chronos)
+## Projects
 
-**Phishing analysis** · Future Interns  
-During my cybersecurity internship, I analyzed five sample emails and documented the evidence behind each classification. [Read the report ↗](https://github.com/nishantx4/FUTURE_CS_02/blob/main/Phishing_Detection_Awareness_Report_FUTURE_CS_02.docx)
+<a href="https://stellarlink.site/"><img src="./ghost-cover.png" width="100%" alt="GhostRecon · Python terminal dashboard for web and API assessment reports"></a>
 
-I'm open to **paid application security or software development internships** for **2–3 months**, preferably remote. [Get in touch on LinkedIn ↗](https://www.linkedin.com/in/nishant-kale-112007369/)
+I wanted a reviewer to see **why** a finding was flagged. GhostRecon puts the evidence, severity, and confidence together in a terminal dashboard. It exports Markdown for people and JSON for tools. Optional Ed25519 signatures let a reviewer check whether a report has changed. [Project notes ↗](https://stellarlink.site/)
+
+<a href="https://github.com/nishantx4/Chronos"><img src="./chronos-cover.png" width="100%" alt="Chronos · JavaScript browser extension"></a>
+
+Chronos watches the YouTube player for changes during ad breaks, then skips or speeds through them. I built a popup that tracks skipped ads and estimates time saved. [Explore the extension ↗](https://github.com/nishantx4/Chronos) · [See the popup UI ↗](https://github.com/nishantx4/Chronos/blob/main/popup.html)
+
+## Toolkit
+
+<img src="./toolkit.png" width="100%" alt="Build with Python, JavaScript, and Flask. Browser work with Manifest V3, DevTools, and DOM APIs. Tools include Postman, curl, and Git.">
+
+## Field notes
+
+During my cybersecurity internship at **Future Interns**, I wrote three assessment reports. Two examples give a quick sense of how I document evidence and remediation.
+
+- **Phishing analysis** — I classified five sample emails and recorded the evidence behind each call. [Read the report ↗](https://github.com/nishantx4/FUTURE_CS_02/blob/main/Phishing_Detection_Awareness_Report_FUTURE_CS_02.docx)
+- **API risk analysis** — I assessed three demo APIs using Postman, curl, and browser DevTools. The report documents nine findings against the OWASP API Security Top 10. [Read the assessment ↗](https://github.com/nishantx4/FUTURE_CS_03)
+
+## GitHub & research
+
+<img src="./field-index.png" width="100%" alt="Eight public non-fork project repositories, three internship reports, and one co-authored paper as of December 2026.">
+
+December 2026 · Project count excludes forks and this profile repository. [Browse repositories ↗](https://github.com/nishantx4?tab=repositories)
+
+**Open to paid internships** in application security or software development for **2–3 months**, preferably remote. [Get in touch on LinkedIn ↗](https://www.linkedin.com/in/nishant-kale-112007369/)
